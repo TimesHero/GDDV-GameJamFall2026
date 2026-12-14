@@ -106,7 +106,7 @@ GameObject:
   - component: {fileID: 3894237918880114129}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -140,10 +140,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1cfb130d99ab3046a1d90eb72271086, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  minSize: 0
+  maxSize: 0
   decayRate: 0.15
   deathThreshold: 0.25
   deathDelay: 5
-  minimumSize: 0.2
   jumpDecay: 0
   jumpSpeed: 4
   groundCheckLoc: {fileID: 558908917152271903}

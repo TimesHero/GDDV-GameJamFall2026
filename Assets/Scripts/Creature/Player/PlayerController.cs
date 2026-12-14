@@ -4,11 +4,15 @@ using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
+    [Header("Size Bounds")]
+    [SerializeField] float minSize;
+    [SerializeField] float maxSize;
+    [Header("Decay Values")]
     [SerializeField] float decayRate;
     [SerializeField] float deathThreshold;
     [SerializeField] float deathDelay;
-    [SerializeField] float minimumSize;
     [SerializeField] float jumpDecay;
+
     [SerializeField] float jumpSpeed;
     bool grounded = false;
     [SerializeField] Transform groundCheckLoc;
@@ -25,7 +29,7 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (transform.localScale.x > minimumSize)
+        if (transform.localScale.x > minSize)
         {
             gameObject.transform.localScale -= decayRate * Time.deltaTime * Vector3.one;
         }
@@ -64,10 +68,19 @@ public class PlayerController : MonoBehaviour
             myRb.linearVelocityY = 0;
             myRb.AddForceY(jumpSpeed, ForceMode2D.Impulse);
             transform.localScale -= jumpDecay * Vector3.one;
-            if (transform.localScale.x < minimumSize)
+            if (transform.localScale.x < minSize)
             {
-                transform.localScale = Vector3.one * minimumSize;
+                transform.localScale = Vector3.one * minSize;
             }
+        }
+    }
+
+    public void Eat(float value)
+    {
+        transform.localScale += Vector3.one * value;
+        if (transform.localScale.x > maxSize)
+        {
+            transform.localScale = Vector3.one * maxSize;
         }
     }
 }
