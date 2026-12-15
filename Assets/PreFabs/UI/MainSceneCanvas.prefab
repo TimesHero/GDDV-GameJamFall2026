@@ -120,7 +120,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 5037639536537076464}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 3235520143951790151}
+        m_TargetAssemblyTypeName: QuestionPanel, Assembly-CSharp
+        m_MethodName: ProcessAnswer
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &562846133066371073
 GameObject:
   m_ObjectHideFlags: 0
@@ -545,6 +557,7 @@ GameObject:
   - component: {fileID: 6952654883980791675}
   - component: {fileID: 2262234018301026829}
   - component: {fileID: 1553715810969360657}
+  - component: {fileID: 3235520143951790151}
   m_Layer: 5
   m_Name: QuestionPanel
   m_TagString: Untagged
@@ -611,6 +624,24 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &3235520143951790151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2738339280888296001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3be7a1e5f40cf7c43b8bb83fbfab1613, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::QuestionPanel
+  playerMovement: {fileID: 0}
+  titleText: {fileID: 2225338851621434785}
+  option1Text: {fileID: 7271726109483433933}
+  option2Text: {fileID: 3297154377729252420}
+  option3Text: {fileID: 1774862333049128498}
+  option4Text: {fileID: 1195207460054753959}
 --- !u!1 &3276817186539146624
 GameObject:
   m_ObjectHideFlags: 0
@@ -731,7 +762,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4120727023985528352}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 3235520143951790151}
+        m_TargetAssemblyTypeName: QuestionPanel, Assembly-CSharp
+        m_MethodName: ProcessAnswer
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 2
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &3520705091919982618
 GameObject:
   m_ObjectHideFlags: 0
@@ -1903,7 +1946,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 4937985381445628865}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 3235520143951790151}
+        m_TargetAssemblyTypeName: QuestionPanel, Assembly-CSharp
+        m_MethodName: ProcessAnswer
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 3
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &7213254004821420661
 GameObject:
   m_ObjectHideFlags: 0
@@ -2227,7 +2282,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 9133422453056196501}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 3235520143951790151}
+        m_TargetAssemblyTypeName: QuestionPanel, Assembly-CSharp
+        m_MethodName: ProcessAnswer
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 4
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &8040357078165850458
 GameObject:
   m_ObjectHideFlags: 0

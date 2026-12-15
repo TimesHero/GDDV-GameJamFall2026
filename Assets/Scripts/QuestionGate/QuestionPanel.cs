@@ -12,7 +12,8 @@ public class QuestionPanel : MonoBehaviour
     [SerializeField] TextMeshProUGUI option4Text;
     int correctAnswer;
     Collider2D triggeredCollider;
-    public void SetupPanel(QuestionData data, Collider2D gateCollider)
+    Rigidbody2D segmentRb;
+    public void SetupPanel(QuestionData data, Collider2D gateCollider, Rigidbody2D gateSegmentRb)
     {
         titleText.text = data.Question;
         option1Text.text = data.Option1;
@@ -22,6 +23,7 @@ public class QuestionPanel : MonoBehaviour
         correctAnswer = data.CorrectAnswer;
         Debug.Log($"The correct answer is {correctAnswer}");
         triggeredCollider = gateCollider;
+        segmentRb = gateSegmentRb;
     }
 
     public void ProcessAnswer(int answer)
@@ -34,7 +36,8 @@ public class QuestionPanel : MonoBehaviour
         }
         else
         {
-            // die
+            segmentRb.bodyType = RigidbodyType2D.Dynamic;
+            gameObject.SetActive(false);
         }
     }
 }

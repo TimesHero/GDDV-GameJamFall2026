@@ -5,6 +5,7 @@ public class QuestionGate : MonoBehaviour
     [SerializeField] QuestionPanel questionPanel;
     [SerializeField] QuestionData questionData;
     Collider2D myCollider;
+    [SerializeField] Rigidbody2D segmentRb;
 
     private void Start()
     {
@@ -17,7 +18,7 @@ public class QuestionGate : MonoBehaviour
         {
             collision.GetComponent<PlayerMovement>().FreezeMovement();
             questionPanel.gameObject.SetActive(true);
-            questionPanel.SetupPanel(questionData, myCollider);
+            questionPanel.SetupPanel(questionData, myCollider, segmentRb);
         }
     }
 }
