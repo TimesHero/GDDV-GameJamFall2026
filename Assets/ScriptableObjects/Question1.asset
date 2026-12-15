@@ -12,3 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 25a0a2b34def0894fa0235840082af05, type: 3}
   m_Name: Question1
   m_EditorClassIdentifier: Assembly-CSharp::QuestionData
+  question: Test
+  option1: 1
+  option2: 2
+  option3: 3
+  option4: 4
+  correctAnswer: 1
