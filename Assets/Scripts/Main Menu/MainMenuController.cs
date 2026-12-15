@@ -6,7 +6,7 @@ public class MainMenuController : MonoBehaviour
     public void StartGame()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene("MainScene");
+        SceneManager.LoadScene("GameScene");
         //FMODUnity.RuntimeManager.PlayOneShot("event:/UI Button", transform.position);
     }
     public void MainMenu()
