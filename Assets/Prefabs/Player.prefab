@@ -77,11 +77,11 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 2097112515
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: -418740297479992355, guid: c5aa67b95ceccbed696a63a11faee6df, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -140,13 +140,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a1cfb130d99ab3046a1d90eb72271086, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  minSize: 0
-  maxSize: 0
-  decayRate: 0.15
+  minSize: 0.2
+  maxSize: 1.5
+  decayRate: 0.05
   deathThreshold: 0.25
   deathDelay: 5
-  jumpDecay: 0
-  jumpSpeed: 4
+  jumpDecay: 0.15
+  jumpSpeed: 7
   groundCheckLoc: {fileID: 558908917152271903}
 --- !u!114 &1517428195987728198
 MonoBehaviour:
@@ -204,7 +204,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!70 &3894237918880114129
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
