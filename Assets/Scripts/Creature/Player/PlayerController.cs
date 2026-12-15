@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Events;
 
 public class PlayerController : MonoBehaviour
 {
@@ -19,6 +20,11 @@ public class PlayerController : MonoBehaviour
     Vector2 groundCheckDimensions = new Vector2(0.55f, 0.01f);
     Coroutine deathCountdown;
     Rigidbody2D myRb;
+    bool isDead = false;
+    [Header("Events")]
+    public UnityEvent onJumped;
+    public UnityEvent onAte;
+    public UnityEvent onDied;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -58,15 +64,20 @@ public class PlayerController : MonoBehaviour
 
     void Die()
     {
+        if (isDead) return;
+        isDead = true;
         Debug.Log("The Player has died");
+        onDied.Invoke();
     }
 
     void OnJump()
     {
+        if (isDead) return;
         if (grounded)
         {
             myRb.linearVelocityY = 0;
             myRb.AddForceY(jumpSpeed, ForceMode2D.Impulse);
+            onJumped.Invoke();
             transform.localScale -= jumpDecay * Vector3.one;
             if (transform.localScale.x < minSize)
             {
@@ -77,6 +88,8 @@ public class PlayerController : MonoBehaviour
 
     public void Eat(float value)
     {
+        if (isDead) return;
+        onAte.Invoke();
         transform.localScale += Vector3.one * value;
         if (transform.localScale.x > maxSize)
         {
