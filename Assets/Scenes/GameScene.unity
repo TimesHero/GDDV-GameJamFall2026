@@ -134,7 +134,7 @@ GameObject:
   - component: {fileID: 339810106}
   - component: {fileID: 339810105}
   m_Layer: 0
-  m_Name: Pilars
+  m_Name: Pilars(can go in front of)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -843,23 +843,23 @@ Tilemap:
   - first: {x: 7, y: -4, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
+      m_TileIndex: 1
+      m_TileSpriteIndex: 1
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
-      m_AllTileFlags: 2147483649
+      m_AllTileFlags: 1
   - first: {x: 8, y: -4, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
-      m_AllTileFlags: 2147483649
+      m_AllTileFlags: 1
   - first: {x: 9, y: -4, z: 0}
     second:
       serializedVersion: 2
@@ -973,23 +973,23 @@ Tilemap:
   - first: {x: 5, y: -3, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
+      m_TileIndex: 1
+      m_TileSpriteIndex: 1
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
-      m_AllTileFlags: 2147483649
+      m_AllTileFlags: 1
   - first: {x: 6, y: -3, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
-      m_AllTileFlags: 2147483649
+      m_AllTileFlags: 1
   - first: {x: 7, y: -3, z: 0}
     second:
       serializedVersion: 2
@@ -1393,13 +1393,13 @@ Tilemap:
   - first: {x: 10, y: 0, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
+      m_TileIndex: 1
+      m_TileSpriteIndex: 1
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
-      m_AllTileFlags: 2147483649
+      m_AllTileFlags: 1
   - first: {x: 11, y: 0, z: 0}
     second:
       serializedVersion: 2
@@ -1423,13 +1423,13 @@ Tilemap:
   - first: {x: 8, y: 1, z: 0}
     second:
       serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
-      m_AllTileFlags: 2147483649
+      m_AllTileFlags: 1
   - first: {x: 9, y: 1, z: 0}
     second:
       serializedVersion: 2
@@ -1522,18 +1522,18 @@ Tilemap:
       m_AllTileFlags: 1
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 68
+  - m_RefCount: 62
     m_Data: {fileID: 11400000, guid: 32141b6461be3924fb7f791ad28d36df, type: 2}
-  - m_RefCount: 26
+  - m_RefCount: 29
     m_Data: {fileID: 11400000, guid: 3cc18de9ed4845740b57e39167c73c33, type: 2}
-  - m_RefCount: 25
+  - m_RefCount: 28
     m_Data: {fileID: 11400000, guid: 8ac35e5d0ecedf74180bfacc46740271, type: 2}
   m_TileSpriteArray:
-  - m_RefCount: 68
+  - m_RefCount: 62
     m_Data: {fileID: 970539468, guid: 68dea9aeffe69444e9c41bbb72f287f2, type: 3}
-  - m_RefCount: 26
+  - m_RefCount: 29
     m_Data: {fileID: -1030436270, guid: 68dea9aeffe69444e9c41bbb72f287f2, type: 3}
-  - m_RefCount: 25
+  - m_RefCount: 28
     m_Data: {fileID: -2368410768631966238, guid: 68dea9aeffe69444e9c41bbb72f287f2, type: 3}
   m_TileMatrixArray:
   - m_RefCount: 119
@@ -2729,6 +2729,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3be7a1e5f40cf7c43b8bb83fbfab1613, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::QuestionPanel
+--- !u!114 &1149303027 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5061386347532627261, guid: 94c07bee373cd3d4b809c52628e943e7, type: 3}
+  m_PrefabInstance: {fileID: 421470808}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!114 &1174539903 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1005, guid: 9bbb77fdb04eac53177b63b22b75daa6, type: 3}
@@ -2946,6 +2957,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: AudioManager
       objectReference: {fileID: 0}
+    - target: {fileID: 6881915287521099130, guid: e6a6ea8fd99fd1a4ba373ef2f87358e7, type: 3}
+      propertyPath: jumpSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 17c6ebe3371d01646b595f644fa4f299, type: 3}
+    - target: {fileID: 6881915287521099130, guid: e6a6ea8fd99fd1a4ba373ef2f87358e7, type: 3}
+      propertyPath: deathSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 97ac465600384064fb5c587885d98a47, type: 3}
+    - target: {fileID: 6881915287521099130, guid: e6a6ea8fd99fd1a4ba373ef2f87358e7, type: 3}
+      propertyPath: victorySound
+      value: 
+      objectReference: {fileID: 8300000, guid: de2377727a01d6a47bf28407d8603dab, type: 3}
     - target: {fileID: 7373743392086088823, guid: e6a6ea8fd99fd1a4ba373ef2f87358e7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 563.43536
@@ -3690,7 +3713,7 @@ GameObject:
   - component: {fileID: 1395557307}
   - component: {fileID: 1395557306}
   m_Layer: 0
-  m_Name: Walls
+  m_Name: Walls(will block player)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6607,6 +6630,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9bbb77fdb04eac53177b63b22b75daa6, type: 3}
+--- !u!114 &1914733570 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2820732414332507873, guid: 94c07bee373cd3d4b809c52628e943e7, type: 3}
+  m_PrefabInstance: {fileID: 421470808}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1 &2099441542
 GameObject:
   m_ObjectHideFlags: 0
@@ -6694,6 +6728,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2340906971435196763, guid: d99e9c9138c47094691041cbda1b508e, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 1174539903}
+    - target: {fileID: 2340906971435196763, guid: d99e9c9138c47094691041cbda1b508e, type: 3}
+      propertyPath: winText
+      value: 
+      objectReference: {fileID: 1149303027}
+    - target: {fileID: 2340906971435196763, guid: d99e9c9138c47094691041cbda1b508e, type: 3}
+      propertyPath: deathText
+      value: 
+      objectReference: {fileID: 1914733570}
     - target: {fileID: 6916821578259615318, guid: d99e9c9138c47094691041cbda1b508e, type: 3}
       propertyPath: m_Name
       value: GameManager
