@@ -29,6 +29,8 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
+        if (Time.timeScale == 0f) return; //skips input when menus open to prevent jumping while "paused"
+
         if(animator.GetBool("isDead") != true){ // if player is not dead
             float xVelocity = Mathf.MoveTowards(RB.linearVelocityX, InputManager.instance.moveInput.x * moveSpeed, acceleration * Time.deltaTime);
             RB.linearVelocity = new Vector2(xVelocity, RB.linearVelocityY);
@@ -57,6 +59,9 @@ public class PlayerMovement : MonoBehaviour
                     Jump();
                     if (doubleJumpParticles != null)
                         doubleJumpParticles.Play();
+
+                    if (AudioM.instance != null) //makes sure AudioM isn't missing
+                        AudioM.instance.SecondJump(); //play double jump sound
                 }
             }
             HandleTurning(); // visual for player sprite flipping
