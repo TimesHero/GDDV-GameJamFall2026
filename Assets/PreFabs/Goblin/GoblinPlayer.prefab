@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1003}
   - component: {fileID: 1004}
   - component: {fileID: 1005}
+  - component: {fileID: 6811105693044974120}
   m_Layer: 0
   m_Name: GoblinPlayer
   m_TagString: Player
@@ -46,7 +47,7 @@ BoxCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 6200000, guid: 154eff2902f702b44899a283785eb264, type: 2}
+  m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -130,6 +131,18 @@ MonoBehaviour:
     m_Bits: 1
   spriteRenderer: {fileID: 1002}
   animator: {fileID: 2002}
+--- !u!114 &6811105693044974120
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86246ace2cf6a684c81f4ffc5750a50d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraFollow
 --- !u!1 &2000
 GameObject:
   m_ObjectHideFlags: 0

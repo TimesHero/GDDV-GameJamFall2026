@@ -74,6 +74,13 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+    public void FreezeMovement()
+    {
+        rb.linearVelocity = Vector2.zero;
+        animator.SetBool(IsWalking, false);
+        this.enabled = false;
+    }
+
     private void FixedUpdate()
     {
         isGrounded = rb.linearVelocity.y <= 0.1f && OnGround();
