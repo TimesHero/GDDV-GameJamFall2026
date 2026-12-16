@@ -45,6 +45,7 @@ public class MenuManager : MonoBehaviour
 
     public void ReturnTolevelMenu()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("LevelPicker");
     }
 
