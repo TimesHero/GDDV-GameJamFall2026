@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1004}
   - component: {fileID: 1005}
   - component: {fileID: 6811105693044974120}
+  - component: {fileID: 851688825836529700}
   m_Layer: 0
   m_Name: GoblinPlayer
   m_TagString: Player
@@ -47,7 +48,7 @@ BoxCollider2D:
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 6200000, guid: 154eff2902f702b44899a283785eb264, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -143,6 +144,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 86246ace2cf6a684c81f4ffc5750a50d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraFollow
+  cam: {fileID: 0}
+--- !u!114 &851688825836529700
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b515d134229c640469fad3115d595005, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeathHandler
+  respawnDelay: 1
+  gameManager: {fileID: 2340906971435196763, guid: d99e9c9138c47094691041cbda1b508e, type: 3}
+  deathEffect: {fileID: 8391719677172566783, guid: 5fa6965b78691d44badb5efb76eca853, type: 3}
 --- !u!1 &2000
 GameObject:
   m_ObjectHideFlags: 0
