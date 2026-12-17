@@ -32,7 +32,12 @@ public class LevelTwistMoveObject : MonoBehaviour
             // move the obstacle the proper amount 
         }
         movingObject.transform.position = moveToPoint.transform.position; // in case there was an
-        
+        DeathObstacles obstacle = movingObject.GetComponent<DeathObstacles>();
+        if (obstacle != null)
+        {
+            obstacle.ToggleGlow(true);
+        }
+
     }
 
 }
