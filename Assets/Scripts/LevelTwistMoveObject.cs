@@ -29,12 +29,18 @@ public class LevelTwistMoveObject : MonoBehaviour
         {
             yield return new WaitForSeconds(breakBetweenMoving); // wait
             movingObject.transform.position = new Vector2(Mathf.Lerp(movingObject.transform.position.x, moveToPoint.transform.position.x, moveAmount / 100f), Mathf.Lerp(movingObject.transform.position.y, moveToPoint.transform.position.y, moveAmount / 100f));
+            // time crunch workaround to loop lasting notably longer than the time it takes for the object to move, delaying the activation of the lights by 1-2 seconds
+            if (movingObject.transform.position == moveToPoint.transform.position)
+            {
+                break;
+            }
             // move the obstacle the proper amount 
         }
         movingObject.transform.position = moveToPoint.transform.position; // in case there was an
         DeathObstacles obstacle = movingObject.GetComponent<DeathObstacles>();
         if (obstacle != null)
         {
+            Debug.Log("I ran");
             obstacle.ToggleGlow(true);
         }
 
