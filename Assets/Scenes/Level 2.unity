@@ -900,7 +900,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 6038117702557440653, guid: b8e74ee653ff1924b85684837a43654a, type: 3}
       propertyPath: sceneToLoad
-      value: Level 2
+      value: Level 3
       objectReference: {fileID: 0}
     - target: {fileID: 6038117702557440653, guid: b8e74ee653ff1924b85684837a43654a, type: 3}
       propertyPath: completionText
