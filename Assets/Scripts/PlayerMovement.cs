@@ -117,6 +117,11 @@ public class PlayerMovement : MonoBehaviour
     }
 
 
+    public bool IsDead() // lets other scripts check if the player is dead
+    {
+        return animator.GetBool("isDead");
+    }
+
     public void KillPlayer() // when player touches somthing that would kill it
     {
         animator.SetBool("isDead", true); // this is to make the dead state
