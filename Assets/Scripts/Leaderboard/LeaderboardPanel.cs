@@ -14,6 +14,18 @@ public class LeaderboardPanel : MonoBehaviour // makes a row for each score
         ShowScores(); // refresh every time the panel opens
     }
 
+    private void Update()
+    {
+        bool holdingCtrlShift = Input.GetKey(KeyCode.LeftControl) && Input.GetKey(KeyCode.LeftShift);
+
+        if (holdingCtrlShift && Input.GetKeyDown(KeyCode.Delete)) // secret key to clear the leaderboard
+        {
+            LeaderboardManager.ClearScores();
+            currentRun = null;
+            ShowScores();
+        }
+    }
+
     public void HighlightRun(ScoreEntry run)
     {
         currentRun = run;

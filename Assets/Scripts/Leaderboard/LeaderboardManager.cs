@@ -23,6 +23,14 @@ public static class LeaderboardManager // saves and loads the scores, static lik
         Save();
     }
 
+    public static void ClearScores()
+    {
+        scoreList = new ScoreList(); // empty the list
+
+        if (File.Exists(FilePath))
+            File.Delete(FilePath); // delete the save file too
+    }
+
     private static void Load()
     {
         if (File.Exists(FilePath))
