@@ -1,0 +1,22 @@
+Wizzypus - Credits
+==================
+
+Made by the GDDV Fall 2026 Game Jam teams.
+All art, audio and code not listed below was made by the teams.
+
+
+Third-Party Assets
+------------------
+
+Font: Tomorrow Night
+  By VEXED - https://v3x3d.itch.io
+  License: Creative Commons Attribution 4.0 (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+  Used in: menus, HUD and leaderboard text
+  Changes: converted to TextMeshPro font assets
+
+UI Pack - Adventure (1.1)
+  By Kenney - https://www.kenney.nl
+  License: Creative Commons Zero (CC0)
+  http://creativecommons.org/publicdomain/zero/1.0/
+  Used in: UI panels, buttons and banners
